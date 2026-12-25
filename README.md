@@ -7,5 +7,5 @@
 ```
 ---
 
-Telegram: `@SOUNDW4V3`
+Telegram: `@a1ra_d`
 Email: `aira_d@vk.com`
